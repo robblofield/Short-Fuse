@@ -66,10 +66,20 @@ public class Bomb : MonoBehaviour
         {
             if (hit == null) continue;
 
+            // Defeat any caught enemines in the blast
+            Enemy enemy = hit.GetComponentInParent<Enemy>();
+            if (enemy != null)
+            {
+                enemy.Defeat();
+                continue;
+            }
+
+            // Destroy any caught destriuctible items in the blast
             Destructible destructible = hit.GetComponentInParent<Destructible>();
             if (destructible != null && processedDestructibles.Add(destructible))
                 destructible.DestroyObject();
 
+            // Launch player as ragdoll if caught in the blast
             PlayerController player = hit.GetComponentInParent<PlayerController>();
             if (player != null)
             {

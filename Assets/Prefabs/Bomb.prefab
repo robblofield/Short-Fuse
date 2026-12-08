@@ -130,8 +130,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f2a49adb393752f40900c25969f4fb14, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  fuseTime: 4
-  explosionRadius: 5
+  fuseTime: 3
+  explosionRadius: 6
   explosionForce: 16
   fuseBeep: {fileID: 8300000, guid: 3c054b35f47551f4290c6633fd517393, type: 3}
   explosionSound: {fileID: 8300000, guid: 54d237040aca5b44fb99a0ba05489dc7, type: 3}
